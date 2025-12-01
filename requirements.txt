@@ -1,0 +1,17 @@
+# Azure Functions runtime
+azure-functions==1.18.0
+
+# Cosmos DB SDK
+azure-cosmos==4.5.1
+
+# HTTP client for external requests
+requests==2.31.0
+
+# JSON handling and validation
+pydantic==2.5.0
+
+# Date and time utilities
+python-dateutil==2.8.2
+
+# UUID generation
+uuid==1.30
